@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="340" viewBox="0 0 1280 340" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16A34A"/>
+      <stop offset="1" stop-color="#0A6B3B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+
+  <!-- soft disc so Handy's brand-green body reads against the green banner -->
+  <circle cx="205" cy="170" r="126" fill="#ECFDF5"/>
+
+  <!-- real Handy mascot -->
+  <image href="handy.svg" xlink:href="handy.svg" x="96" y="34" width="218" height="272" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- real Handoff wordmark (white) -->
+  <image href="logo-wordmark.svg" xlink:href="logo-wordmark.svg" x="432" y="74" width="212" height="41" preserveAspectRatio="xMinYMid meet"/>
+
+  <text x="430" y="200" fill="#FFFFFF" font-size="68" font-weight="800" letter-spacing="-1.5">Takeoff Benchmark</text>
+  <text x="433" y="249" fill="#D1FAE5" font-size="26" font-weight="500">How close can a frontier LLM get to a real construction estimate?</text>
+</svg>

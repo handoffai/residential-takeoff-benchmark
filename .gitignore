@@ -1,0 +1,50 @@
+# ── dependencies / build ──────────────────────────────────────────────
+node_modules
+.next
+tsconfig.tsbuildinfo
+
+# ── secrets — never commit real env files (keep only the example) ─────
+.env
+.env.*
+!.env.local.example
+
+# ── local machine noise ────────────────────────────────────────────────
+*.log
+.DS_Store
+.claude/
+
+# ── benchmark data never ships — cases are shared on request ───────────
+# (research@handoff.ai). No blueprint PDFs, no ground truth, no run data.
+*.pdf
+
+# Eval cases (pdf.pdf + gt.csv + metadata.json) are dropped into
+# harbor/inputs/ locally; only the placeholder ships.
+harbor/inputs/*
+!harbor/inputs/.gitkeep
+
+# Sweep task lists and aggregated metric output (harbor/.gitignore
+# already covers the generated tasks/ tree)
+harbor/tasks-*.txt
+harbor/leaderboard.json
+
+# Run results always stay local: converted runs (runs/), sweep output
+# (runs-*/), frozen baselines (baseline/), and per-trade result tables.
+runs/*
+!runs/.gitkeep
+runs-*/
+baseline/*
+!baseline/.gitkeep
+*_per_trade.md
+
+# ── internal tooling — not part of the public benchmark ────────────────
+harbor/scripts/fetch-eval-cases.py
+scripts/add-handoff-h1-results.mjs
+scripts/freeze-baseline.mjs
+scripts/build-video-summary.mjs
+remotion/
+public/data/
+
+# ── python ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/

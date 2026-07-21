@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  /* H1 signature accent — kept equal to palette.ts H1.base so the app and the
+     Remotion video render identical brand green. Consumed by the animation
+     layer (e.g. the H1 bar pulse / marker ring below). */
+  --h1-accent: #00b25f;
+  --h1-accent-rgb: 0 178 95;
+  --viz-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body {
+  /* Geist (Handoff's body font) with a safe system fallback. Inline SVG charts
+     keep the explicit system stack on purpose — their exports must render
+     standalone without webfonts. */
+  font-family: var(--font-geist), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+h1 {
+  /* Bricolage Grotesque for the page title — Handoff's display face. */
+  font-family: var(--font-bricolage), var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ---- Chart animation layer ------------------------------------------------
+   Entry animations are driven by inline transitions in the chart components
+   (bars scaleX, lines strokeDashoffset, cells opacity). Persistent H1 emphasis
+   (an infinite pulse / ring) lives here as keyframes so it keeps looping. */
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes h1BarPulse {
+    0%,
+    100% {
+      filter: drop-shadow(0 0 0 rgb(var(--h1-accent-rgb) / 0));
+    }
+    50% {
+      filter: drop-shadow(0 0 6px rgb(var(--h1-accent-rgb) / 0.55));
+    }
+  }
+  @keyframes h1MarkerRing {
+    0% {
+      transform: scale(0.6);
+      opacity: 0.85;
+    }
+    100% {
+      transform: scale(2.6);
+      opacity: 0;
+    }
+  }
+  .h1-bar-glow {
+    animation: h1BarPulse 2.2s ease-in-out infinite;
+  }
+  .h1-marker-ring {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: h1MarkerRing 2s ease-out infinite;
+  }
+}
+
+/* Reduced-motion backstop: neutralize every viz transition/animation so charts
+   render their final state instantly. */
+@media (prefers-reduced-motion: reduce) {
+  .viz-animate,
+  .viz-animate * {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+    stroke-dashoffset: 0 !important;
+  }
+}

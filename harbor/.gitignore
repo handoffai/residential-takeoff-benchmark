@@ -1,0 +1,17 @@
+# Generated task tree — rebuilt by scripts/build-tasks.py
+tasks/
+
+# Cached page renders per input
+inputs/*/pages/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.uv/
+*.egg-info/
+
+# Local scratch
+.env
+.env.local
+*.log

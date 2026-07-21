@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="452" viewBox="0 0 1000 452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="Takeoff accuracy leaderboard. Handoff-h1 81.6 percent leads in green; other models in gray.">
+<g stroke="#2A3038" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round">
+<line x1="250" y1="20" x2="250" y2="408"/>
+<line x1="415" y1="20" x2="415" y2="408"/>
+<line x1="580" y1="20" x2="580" y2="408"/>
+<line x1="745" y1="20" x2="745" y2="408"/>
+<line x1="910" y1="20" x2="910" y2="408"/>
+</g>
+<g fill="#8B949E" font-size="15" font-weight="600" text-anchor="middle">
+<text x="250" y="435">0%</text>
+<text x="415" y="435">25%</text>
+<text x="580" y="435">50%</text>
+<text x="745" y="435">75%</text>
+<text x="910" y="435">100%</text>
+</g>
+<rect x="250" y="44.0" width="538.56" height="6" rx="3" fill="#25D083"/>
+<rect x="250" y="86.0" width="512.16" height="6" rx="3" fill="#6E7681"/>
+<rect x="250" y="128.0" width="405.24" height="6" rx="3" fill="#6E7681"/>
+<rect x="250" y="170.0" width="386.76" height="6" rx="3" fill="#6E7681"/>
+<rect x="250" y="212.0" width="360.36" height="6" rx="3" fill="#6E7681"/>
+<rect x="250" y="254.0" width="359.70" height="6" rx="3" fill="#6E7681"/>
+<rect x="250" y="296.0" width="355.74" height="6" rx="3" fill="#6E7681"/>
+<rect x="250" y="338.0" width="274.56" height="6" rx="3" fill="#6E7681"/>
+<rect x="250" y="380.0" width="229.02" height="6" rx="3" fill="#6E7681"/>
+<g transform="translate(36.00,36.47) scale(0.8778)" fill="#25D083"><path d="M14.5877 17.7998H10.4833C10.0339 17.7998 9.6694 18.1624 9.6694 18.6097V23.9992H15.4014V18.6097C15.4014 18.1624 15.0369 17.7998 14.5875 17.7998H14.5877Z"/><path d="M23.5171 5.4084L13.6161 0.265055C12.9357 -0.0883518 12.1246 -0.0883518 11.4442 0.265055L1.54369 5.4084C0.594773 5.90143 0 6.87829 0 7.94357V21.3492C0 22.8131 1.19231 23.9998 2.6631 23.9998H5.26759V8.76198C5.26759 8.31374 5.63258 7.95023 6.08316 7.95023H8.85469C9.30503 7.95023 9.67002 8.31351 9.67002 8.76175V13.3418C9.67002 13.7901 10.035 14.1536 10.4856 14.1536H14.5865C15.037 14.1536 15.4023 13.7901 15.4023 13.3416V8.76198C15.4023 8.31374 15.7672 7.95023 16.2178 7.95023H18.9894C19.4397 7.95023 19.8047 8.31351 19.8047 8.76175V23.9996H22.4394C23.8876 23.9996 25.0614 22.8312 25.0614 21.3898V7.94357C25.0614 6.87829 24.4664 5.90143 23.5177 5.4084H23.5171Z"/></g>
+<text x="68" y="47" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">Handoff-H1</text>
+<text x="68" y="89" fill="#E6EDF3" font-size="18" font-weight="500" text-anchor="start" dominant-baseline="central">human-estimator</text>
+<text x="68" y="131" fill="#E6EDF3" font-size="18" font-weight="500" text-anchor="start" dominant-baseline="central">claude-fable-5</text>
+<text x="68" y="173" fill="#E6EDF3" font-size="18" font-weight="500" text-anchor="start" dominant-baseline="central">gpt-5.6</text>
+<text x="68" y="215" fill="#E6EDF3" font-size="18" font-weight="500" text-anchor="start" dominant-baseline="central">claude-opus-4-8</text>
+<text x="68" y="257" fill="#E6EDF3" font-size="18" font-weight="500" text-anchor="start" dominant-baseline="central">Kimi-K2.6</text>
+<text x="68" y="299" fill="#E6EDF3" font-size="18" font-weight="500" text-anchor="start" dominant-baseline="central">claude-sonnet-4-6</text>
+<text x="68" y="341" fill="#E6EDF3" font-size="18" font-weight="500" text-anchor="start" dominant-baseline="central">GLM-5.2</text>
+<text x="68" y="383" fill="#E6EDF3" font-size="18" font-weight="500" text-anchor="start" dominant-baseline="central">DeepSeek-V4-Pro</text>
+<text x="800.56" y="47" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">81.6%</text>
+<text x="774.16" y="89" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">77.6%</text>
+<text x="667.24" y="131" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">61.4%</text>
+<text x="648.76" y="173" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">58.6%</text>
+<text x="622.36" y="215" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">54.6%</text>
+<text x="621.70" y="257" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">54.5%</text>
+<text x="617.74" y="299" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">53.9%</text>
+<text x="536.56" y="341" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">41.6%</text>
+<text x="491.02" y="383" fill="#E6EDF3" font-size="18" font-weight="700" text-anchor="start" dominant-baseline="central">34.7%</text>
+</svg>
